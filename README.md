@@ -1,7 +1,6 @@
 # Progress Report - ElderBridge
 
-**Project**: ElderBridge - Memory Preservation Platform for Seniors  
-**Repository**: [github.com/AKshayNkumar/WebUNo](https://github.com/AKshayNkumar/WebUNo)  
+**Project**: ElderBridge   
 **Live Demo**: [elderbridge-roan.vercel.app](https://elderbridge-roan.vercel.app/)  
 **Hackathon**: 24-Hour Development Sprint  
 **Date**: January 2025
